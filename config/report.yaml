@@ -22,7 +22,7 @@ api:
 llm:
   # LITELLM_API_BASE / LITELLM_API_KEY come from .env (gitignored). This is just
   # the default model name; can be overridden via LITELLM_MODEL env var.
-  model: "local-devstral-small2"
+  model: "local-muse-glimmer"
   temperature: 0.2
   max_tokens: 400
 
