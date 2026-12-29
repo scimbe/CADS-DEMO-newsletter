@@ -43,7 +43,7 @@ is a local generator, not a hosted service; live tunnel/service deployment is ou
 | Facts | Pure Python arithmetic over the fetched JSON — no LLM involved (`src/facts.py`) |
 | Charts | `matplotlib` renders actual PNGs from the fetched numbers (`src/build_chart.py`) — not ASCII art, not LLM-described |
 | Document | `Jinja2` HTML templating (`templates/report.html.j2`) + headless **Google Chrome** `--print-to-pdf` for a real PDF with a real, selectable text layer (`src/render_report.py`) |
-| Narrative | `local-devstral-small2` (via litellm-proxy, OpenAI-compatible client) selects 3–5 pre-computed highlights and writes 2–3 connecting sentences — **and nothing else** (`src/llm_narrative.py`) |
+| Narrative | `local-muse-glimmer` (via litellm-proxy, OpenAI-compatible client) selects 3–5 pre-computed highlights and writes 2–3 connecting sentences — **and nothing else** (`src/llm_narrative.py`) |
 
 ## The "LLM doesn't invent data" contract
 
@@ -104,7 +104,7 @@ pip install -r requirements.txt   # or: pip install -r requirements-lock.txt for
 
 cp .env.example .env
 # edit .env: LITELLM_API_BASE, LITELLM_API_KEY (a scoped litellm-proxy virtual
-# key for local-devstral-small2 — see the operator's demo-portfolio key, or
+# key for local-muse-glimmer — see the operator's demo-portfolio key, or
 # mint your own: curl -X POST $LITELLM_BASE/key/generate ...), LITELLM_MODEL
 
 ./scripts/run_demo.sh
